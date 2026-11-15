@@ -1,0 +1,79 @@
+﻿body {
+    background-color:antiquewhite;
+}
+.mavikutu{
+    width:250px;
+    height:200px;
+    background-color:cornflowerblue;
+    font:bold 20px verdana;
+    margin:50px;
+    padding-top:50px;
+    padding-left:20px;
+    border:5px dotted red;
+    color:darkorange;
+    float:left;
+    box-shadow:rgb(100,50,150),10px 10px;
+}
+.az{
+    border-radius:10px;
+}
+.orta{
+    border-radius:20px;
+}
+.cok{
+    border-radius:30px;
+}
+.yaziyesil{
+    color:green;
+}
+
+.benimbutonum{
+    width:300px;
+    height:50px;
+    font-size:20px;
+    margin:30px;
+    border-radius:20px;
+    color:aliceblue;
+    background-color:chocolate;
+}
+
+.yesil{
+    background-color:green;
+    color:wheat;
+}
+.kirmizi{
+    background-color:red;
+    color:aquamarine;
+}
+
+.kirmizi:hover{
+    background-color:yellow;
+    font-size:25px;
+    border:5px solid groove;
+}
+
+.yesil:hover{
+    width:400px;
+    font-family:'Comic Sans MS';
+    font-size:25px;
+    box-shadow:30px;
+}
+
+.ust{
+    width:100%;
+    height:200px;
+    background-color:red;
+}
+.ortakutu{
+    width:32%;
+    height:500px;
+    margin:5px;
+    float:left;   
+}
+.alt{
+    width:100%;
+    height:300px;
+    background-color:gray;
+    clear:both;
+}
+

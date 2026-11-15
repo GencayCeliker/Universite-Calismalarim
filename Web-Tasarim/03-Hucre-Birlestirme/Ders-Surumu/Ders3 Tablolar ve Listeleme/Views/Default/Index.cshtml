@@ -1,0 +1,159 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <h1>Başlık 1</h1>
+    <h2>Başlık 2</h2>
+    <h3>Başlık 3</h3>
+    <h4>Başlık 4</h4>
+    <h5>Başlık 5</h5>
+    <h6>Başlık 6</h6>
+
+    <table border="1" width="300" height="200">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>4</td>
+        </tr>
+    </table>
+    <br />
+    <h3> Tablolarda Hücre Birleştirme Örneği</h3>
+    <table border="1" width="300" height="100">
+        <tr>
+            <td colspan="2">Elma</td>
+            <td>Armut</td>
+        </tr>
+        <tr>
+            <td>Çilek</td>
+            <td colspan="2">Vişne</td>
+        </tr>
+        <tr>
+            <td colspan="3">Kiraz</td>
+        </tr>
+        <tr>
+            <td>Ayva</td>
+            <td>Nar</td>
+            <td>Portakal</td>
+        </tr>
+    </table>
+
+    <h2>Örnek 2</h2>
+    <table border="1" width="300" height="150">
+        <tr>
+            <td rowspan="2">Portakal</td>
+            <td>Kivi</td>
+            <td>Ayva</td>
+            <td rowspan="3">Elma</td>
+        </tr>
+        <tr>
+            <td>Çilek</td>
+            <td rowspan="2">Kiraz</td>
+        </tr>
+        <tr>
+            <td>Ananas</td>
+            <td>Muz</td>
+        </tr>
+    </table>
+    <br />
+
+    <hr width="300" align="left" color="pink" size="10" />
+
+    <h1>HTML de LİSTELEME</h1>
+    <h3>Sırasız Listeleme</h3>
+
+    <ul type="square">
+        <li>Patates</li>
+        <li>Soğan</li>
+        <li>Patlıcan</li>
+    </ul>
+    <hr />
+
+    <ul>
+        <li>
+            Sebzeler
+            <ul type="circle">
+                <li>Ispanak</li>
+                <li>Pırasa</li>
+            </ul>
+        </li>
+        <li>
+            Meyveler
+            <ul>
+                <li>
+                    Kış Meyveleri
+                    <ul type="square">
+                        <li>Portakal</li>
+                        <li>Mandalina</li>
+                    </ul>
+                </li>
+                <li>
+                    Yaz Meyveleri
+                    <ul type="disc">
+                        <li>Kiraz</li>
+                        <li>Şeftali</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>Sıralı Listeleme</h3>
+
+    <ol  type="a" start="3">
+        <li>Donanım</li>
+        <li>Veri Tabanı</li>
+        <li>Nesne Programlama</li>
+        <li>Görsel Programlama</li>
+    </ol>
+    <hr />
+    <h2>Örnek </h2>
+
+    <ol>
+        <li>SICAK İÇECEKLER
+        <ol type="I">
+            <li>ÇAY</li>
+            <li>KAHVE
+               <ol type="a">
+                   <li>Türk Kahvesi</li>
+                   <li>NESCAFE</li>
+               </ol>
+            </li>
+            <li>SICAK ÇİKOLATA</li>
+        </ol>
+        </li>
+        <li>SOĞUK İÇECEKLER
+        <ol>
+            <li>MEYVE SULARI
+            <ul type="square">
+                <li>Elma</li>
+                <li>Kayısı</li>
+                <li>Vişne</li>
+            </ul>
+            </li>
+            <li>LİMONATA</li>
+        </ol>
+        
+        </li>
+    </ol>
+
+    <br /><br /><br />
+    <br /><br /><br />
+    <br /><br /><br />
+    <br /><br /><br />
+    <br /><br /><br />
+
+
+</body>
+</html>
