@@ -1,0 +1,29 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>BenimLayotum</title>
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Scripts/jquery-3.7.0.min.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="btn-group" role="group" aria-label="Basic outlined example">
+            <a href="/Default/Index" type="button" class="btn btn-outline-primary">İndex</a>
+            <a href="/Default/Sayfa1" type="button" class="btn btn-outline-primary">Sayfa1</a>
+            <a href="/Default/Sayfa2" type="button" class="btn btn-outline-primary">Sayfa2</a>
+            <a href="/Default/Sayfa3" type="button" class="btn btn-outline-primary">Sayfa3</a>
+            <a href="/Default/Sayfa4" type="button" class="btn btn-outline-primary">Sayfa4</a>
+        </div>
+        <br /><br />
+        @RenderBody() 
+    </div>
+</body>
+</html>

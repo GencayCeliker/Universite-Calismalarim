@@ -1,0 +1,74 @@
+﻿
+@{
+    ViewBag.Title = "Sayfa3";
+    Layout = "~/Views/Shared/BenimLayotum.cshtml";
+}
+
+<h2>Sayfa3</h2>
+
+<style>
+    .kutu{
+        width:300px;
+        height:auto;
+        background-color:bisque;
+        font:bold 20px verdana;
+        margin:20px;
+        padding:10px;
+        float:left;
+    }
+</style>
+<div class="kutu">
+    <form method="post" action="/Default/KareBul">
+        örnek1: Karenin alan ve çevresini bul
+        kenar: <input type="number" name="kk" value="1" />
+        <br />
+        <button class="btn btn-warning">Bul</button>
+        <br />
+    </form>
+        Alan: @ViewBag.karealan<br /><br />
+        Çevre: @ViewBag.karecevre
+    
+</div>
+<div class="kutu">
+    <form method="post" action="/Default/DikBUL">
+        örnek1: dikdörtgenin kısa kenarını Giriniz:
+        <input type="number" name="ks" value="1" />
+        <br />dikdörtgenin Uzun kenarını Giriniz:
+        <input type="number" name="uk" value="1" />
+        <br />
+        <button class="btn btn-warning">Bul</button>
+        <br />
+    </form>
+    Alan: @ViewBag.dikalan<br /><br />
+    Çevre: @ViewBag.dikcevre
+
+</div>
+
+<div class="kutu">
+    <form method="post" action="/Default/Bol">
+        örnek3:
+        <input type="number" name="sayi1"  placeholder="1. Sayıyı Girniz" />
+        <br />
+        <input type="number" name="sayi2"  placeholder="2. Sayıyı Girniz" />
+        <br />
+        <button class="btn btn-warning">Bul</button>
+        <br />
+    </form>
+    Sonuç: @ViewBag.bolum<br /><br />
+    
+
+</div>
+<div class="kutu">
+    <form method="post" action="/Default/Yazım">
+        örnek 4: Verilen mesajı istenilen kadar yaz
+        <input type="text" name="mesaj"  placeholder="Mesajınız" />
+        <br />
+        <input type="number" name="sayi"  placeholder="Kaç Kez Yazılsın" />
+        <br />
+        <button class="btn btn-warning">Bul</button>
+        <br />
+    </form>
+    Sonuç:@ViewBag.yaz<br /><br />
+    
+
+</div>

@@ -1,0 +1,46 @@
+﻿
+@{
+    ViewBag.Title = "Sayfa2";
+    Layout = "~/Views/Shared/BenimLayotum.cshtml";
+}
+
+<h2>Sayfa2</h2>
+
+<form method="post" action="/Default/SelamVer">
+    <input type="text" class="form-control" name="ad" placeholder="Adınızı Girniz" />
+    <input type="text" class="form-control" name="soyad" placeholder="Soyadınızı Girniz" />
+    <button class="btn btn-danger">Merhaba</button>
+</form>
+<p class="alert alert-danger">@ViewBag.mesaj</p>
+<hr />
+<br />
+
+
+<form method="post" action="/Default/Topla">
+    <input type="number" class="form-control" name="a" value="1" />
+    <input type="number" class="form-control" name="b" value="1" />
+    <button class="btn btn-danger">Hesapla</button>
+</form>
+<p class="alert alert-success">Sayıların Toplamı: @ViewBag.sonuc</p>
+<hr />
+<br />
+<form method="post" action="/Default/Fakbul">
+    <input type="number" class="form-control" name="sayi" value="1" max="11" />
+
+    <button class="btn btn-outline-warning">Hesapla</button>
+</form>
+
+@{
+    if (ViewBag.f != null)
+    {
+        <p class="alert alert-primary">@ViewBag.sayi != @ViewBag.f</p>
+    }
+}
+<hr />
+<br />
+<form method="post" action="/Default/yaz">
+    1 den <input type="number" class="form-control" name="sayi" value="1" max="11" /> Sayıların toplamı
+
+    <button class="btn btn-outline-warning">Hesapla</button>
+</form>
+<p class="alert alert-primary">@ViewBag.sayi sayı toplamı @ViewBag.b</p>

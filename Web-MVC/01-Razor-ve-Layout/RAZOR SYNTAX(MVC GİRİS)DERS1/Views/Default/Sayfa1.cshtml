@@ -1,0 +1,45 @@
+﻿
+@{
+    ViewBag.Title = "Sayfa1";
+    Layout = "~/Views/Shared/BenimLayotum.cshtml";
+}
+
+<h2>Sayfa1</h2>
+
+@{ 
+    for (int i = 1; i < 11; i++)
+    {
+        @i;<span>&nbsp;&nbsp;</span>
+    }
+}
+
+<hr />
+@{ 
+    foreach (var x in ViewBag.liste)
+    {
+        @x <span>&nbsp;&nbsp;</span>
+    }
+}
+
+<hr />
+@{ 
+    int a = 1;
+}
+
+<div class="col-md-6 col-sm-12">
+    <table class="table table-bordered">
+        <tr style="background-color:aqua">
+            <td>*</td>
+            <td>İsim</td>
+        </tr>
+
+        @foreach (var x in ViewBag.liste)
+        {
+            <tr>
+                <td>@a</td>
+                <td>@x</td>
+            </tr>
+            a++;
+        }
+    </table>
+</div>

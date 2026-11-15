@@ -1,0 +1,121 @@
+﻿
+@{
+    ViewBag.Title = "Sayfa4";
+    Layout = "~/Views/Shared/BenimLayotum.cshtml";
+}
+
+<h2>Sayfa4</h2>
+
+<style>
+    .kutu {
+        width: 300px;
+        height: auto;
+        background-color: bisque;
+        font: bold 20px verdana;
+        margin: 20px;
+        padding: 10px;
+        float: left;
+    }
+</style>
+<div class="kutu">
+    <form action="/Default/Ornek1" method="post">
+        Örnek1; alış fiyatı ve kar oranı girilen bir ürünün satış fiyatını bul
+        <br />
+        <input type="text" placeholder="Alış Fiyatını Giriniz" name="af" class="form-control" />
+        <br />
+        <input type="text" placeholder="Kar Oranı Giriniz" name="ko" class="form-control" />
+        <br />
+        <button class="btn btn-danger">Bul</button>
+    </form>
+    Satış Fiyatı:@ViewBag.sf &nbsp;₺
+</div>
+
+<div class="kutu">
+    <form action="/Default/Ornek2" method="post">
+        Örnek2; Vize Final Notu Değerlerine Göre Ortalama Ve Durum Yaz
+        <br />
+        <input type="number"  value="1" max="100" placeholder="Vize Giriniz" name="v" class="form-control" />
+        <br />
+        <input type="number" value="1" max="100" Final Giriniz" name="f" class="form-control" />
+        <br />
+        <button class="btn btn-danger">Bul</button>
+    </form>
+    Ortalama:@ViewBag.ort &nbsp;
+    Durum:@ViewBag.drm &nbsp;
+</div>
+
+
+<div class="kutu">
+    <form action="/Default/Ornek3" method="post">
+        Örnek3; 1 den Sayıya Kadar Olan Sayıların Toplamı ve Çarpımını Yaz
+        <br />
+        <input type="number"  value="1" max="20" min ="1" name="sayi" class="form-control" />
+        <br />
+        
+        <button class="btn btn-danger">Hesapla</button>
+    </form>
+    Toplamı:<span style="color:aqua">@ViewBag.tplm</span> &nbsp;
+    Çarpımı:@ViewBag.crpm &nbsp;
+</div>
+
+
+<div class="kutu">
+    <form action="/Default/Ornek4" method="post">
+        Örnek3; 1 50 Arasında 20 adaet Rastgele Sayı Üret Tekleri yeşil çiftleri Kırmızı yaz
+        <br />
+
+        <br />
+
+        <button class="btn btn-danger">Hesapla</button>
+    </form>
+    @if (ViewBag.liste != null)
+    {
+        foreach (var x in ViewBag.liste)
+        {
+            if (x % 2 == 0)
+            {
+                <span style="color:red;">@x</span><br />
+            }
+            else
+            {
+                <span style="color:green;">@x</span><br />
+            }
+        }
+    }
+
+</div>
+
+
+<div class="kutu">
+    <form action="/Default/Ornek5" method="post">
+        Örnek5; Haftanın Günlerini Yaz
+        <button class="btn btn-danger">Yaz</button>
+    </form>
+    @{ int s = 1;}
+
+    @if (ViewBag.gunler != null)
+    {
+        foreach (var x in ViewBag.gunler)
+        {
+            @s<span>-</span>@x<br />
+            s++;
+        }
+    }
+
+
+
+</div>
+<div class="kutu">
+    <form action="/Default/Ornek6" method="post">
+        Örnek6;Yılın Rastgele 4 Ayını Yaz
+        <button class="btn btn-danger">Yaz</button>
+    </form>
+   @if (ViewBag.ayliste!=null)
+   {
+       foreach (var x in ViewBag.ayliste)
+       {
+           @x;<br />
+       }
+   }
+
+</div>

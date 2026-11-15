@@ -1,0 +1,187 @@
+﻿@using Uygulama.Models
+@model List<TBLFILM>
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/BenimLAYOUTUM.cshtml";
+}
+@{string isimsil = "a";
+    string isimgüncelle = "b";}
+
+<h2>Film İzle</h2>
+
+<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#exampleModal">
+   Film Ekle
+</button>
+
+<br />
+<br />
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Firma Ekleme</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            @using (Html.BeginForm("YeniFilm", "Default", FormMethod.Post))
+            {
+                <div class="modal-body">
+                    <div class="form-group">
+                        <input type="text" placeholder="Film Adı" class="form-control" name="FilmAdi" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Yönetmen" class="form-control" name="Yonetmen" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Tür" class="form-control" name="Tur" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Süre" class="form-control" name="Sure" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Yayın TArihi" class="form-control" name="YayinTarihi" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Framan Linki" class="form-control" name="FragmanLinki" />
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Afis" class="form-control" name="afis" />
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Film Adı </th>
+            <th>Yönetmen</th>
+            <th>Türü</th>
+            <th>Süre</th>
+            <th>Yayın Tarihi</th>
+            <th>Afis</th>
+            <th>SİL</th>
+            <th>GÜNCELLE</th>
+            <th>Fragman İzle</th>
+            
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var film in Model)
+        {
+            isimsil = isimsil + film.ID;
+            isimgüncelle = isimgüncelle + film.ID;
+        <tr>
+            <td>@film.ID</td>
+            <td>@film.FilmAdi</td>
+            <td>@film.Yonetmen</td>
+            <td>@film.Tur</td>
+            <td>@film.Sure</td>
+            <td>
+                @(film.YayinTarihi.HasValue ? (DateTime.Now.Year - film.YayinTarihi.Value.Year) + " yıl önce" : "Tarih Belirtilmemiş") 
+            </td>
+            <td><img src="@film.afis" height="84" width="128" alt="Resim Açıklaması"></td>
+
+            <td>
+                <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#@isimsil">
+                    sil
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="@isimsil" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                    <span aria-hidden="true">&times;</span>
+                                </button>
+                            </div>
+                            <div class="modal-body">
+                                <b>@film.FilmAdi</b> <span>Bu Filmi Silmek İstediğinize Emin Misiniz?</span>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-danger" data-dismiss="modal">Vazgeç</button>
+                                <a href="/Default/sil/@film.ID" class="btn btn-success">EVET</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td>
+                <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#@isimgüncelle">
+                    Güncelle
+                </button>
+                <br />
+                <br />
+                <!-- Modal -->
+                <div class="modal fade" id="@isimgüncelle" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="exampleModalLabel">Firma Güncelle</h5>
+                                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                    <span aria-hidden="true">&times;</span>
+                                </button>
+                            </div>
+                            @using (Html.BeginForm("Güncelle", "Default", FormMethod.Post))
+                            {
+                                <div class="modal-body">
+                                    <div class="form-group">
+                                        ID:
+                                        <input type="text" readonly value="@film.ID" class="form-control" name="ID" />
+                                    </div>
+                                    Film Adı:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.FilmAdi" class="form-control" name="FilmAdi" />
+                                    </div>
+                                    Yonetmen:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.Yonetmen" class="form-control" name="Yonetmen" />
+                                    </div>
+                                    TUR:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.Tur" class="form-control" name="Tur" />
+                                    </div>
+                                    Süre:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.Sure" class="form-control" name="Sure" />
+                                    </div>
+                                    Tarih:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.YayinTarihi" class="form-control" name="YayinTarihi" />
+                                    </div>
+                                    Youtube Linki:
+
+                                    <div class="form-group">
+                                        <input type="text" value="@film.FragmanLinki" class="form-control" name="FragmanLinki" />
+                                    </div>
+                                    Resim:
+                                    <div class="form-group">
+                                        <input type="text" value="@film.afis" class="form-control" name="afis" />
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Kapat</button>
+                                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                                </div>
+
+                            }
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td><a href="/Default/Dinle/@film.ID" class="btn btn-warning">İzle</a></td>
+        </tr>
+
+        }
+
+    </tbody>
+</table>

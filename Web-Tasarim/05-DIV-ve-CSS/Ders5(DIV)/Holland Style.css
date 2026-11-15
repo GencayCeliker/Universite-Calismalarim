@@ -1,0 +1,38 @@
+﻿body {
+    background-color:aqua;
+
+}
+.Scania {
+    width: 1500px;
+    height: 900px;
+    background-color: red;
+    background-image: url('../../gma.png.jpg');
+    Border: 5px solid darkred;
+    color: darkred;
+    font: bold 25px verdana;
+    /*padding-top: 20px;
+            padding-left: 15px;
+            padding-bottom:30px;
+            padding-right:10px;*/
+    /*padding:20px 10px 30px 15px;*/
+
+    padding: 30px;
+    margin: 30px 20px 10px 15px; /*margin dış boşluk*/
+    text-align: center; /*yazı ortalı yazma*/
+    /*border-radius:15px 20px;*/ /*köşeleri yuvarlak yapma*/
+    /*border-top-left-radius:50px;*/ /*Sol üst köşeyi yuvarlak yapma*/
+    border-radius: 50px; /*komple kutuyu 30 px yuvarlak yapar*/
+    box-shadow: gray 10px 10px inset; /*inset içeri doğru golge*/
+    float: left;
+}
+
+.Scania1 {
+    width: 1500px;
+    height: 900px;
+    background-color: red;
+    background-image: url('../../peakpx.jpg');
+    font: bold 25px verdana;
+    Border: 10px solid blue;
+    text-align: center;
+    clear: both;
+}

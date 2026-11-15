@@ -1,0 +1,121 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <div> 
+        <span style="color:blue;">Controllerdan gelen değişken değeri a=</span> @ViewBag.gonderilen
+
+        <br />
+
+        <h3>Toplam Sonucu: @ViewBag.sonuc</h3>
+
+        <h4>75 sayısı: <span style="color:green">@ViewBag.a</span></h4>
+    </div>
+
+    @{ 
+        int a = 5;
+        int b = 6;
+        int carpim = a * b;
+    }
+
+    <h1> @a ve @b sayılarının çarpımı:@carpim</h1>
+    <h1>@a * @b=@carpim </h1>
+
+    <hr />
+    @{ 
+        for (int i = 1; i <= 10; i++)
+        {
+        <h1 style="color:blueviolet">@i</h1> 
+        }
+    }
+
+<div style="width:500px;background-color:darkblue;border:3px double lime;">
+
+
+    @{
+        var meyveler = new List<string>() { "armut", "ayva", "cilek", "elma", "şeftali" };
+        int s = 1;
+        <hr />
+
+        foreach (var x in meyveler) //meyvelerin her birini ne yapayım
+        {
+            <h3>@s. @x</h3>
+            s++;
+        }
+
+        <hr />
+
+
+
+        <ol type="I">
+            @foreach (var x in meyveler)
+            {
+                <li><h4>@x</h4></li>
+            }
+        </ol>
+        <hr />
+
+
+
+        <ul type="square">
+            @foreach (var x in meyveler)
+            {
+                <li><h4>@x</h4></li>
+            }
+        </ul>
+        <hr />
+
+
+
+        <table border="1"style="color:white">
+            <tr>
+                @foreach (var x in meyveler)
+                {
+                    <td>@x</td>
+                }
+            </tr>
+
+        </table>
+
+
+        <hr />
+        <table border="1"style="color:white">
+            @{int t = 1; } 
+                @foreach (var x in meyveler)
+                {
+
+                    string renk;
+
+                    if (t%2==0)
+                    {
+                        renk = "yellow";
+                    }
+
+                    <tr style="background-color:@renk">
+                        <td>@t</td>
+                        <td>@x</td>
+                    </tr>
+                    t++;
+                }
+            
+        </table>
+
+
+    }
+</div>
+
+
+    <br /><br />
+
+
+</body>
+</html>

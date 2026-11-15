@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ders4 Listeleme", "Ders4 Listeleme\Ders4 Listeleme.csproj", "{6BEA6F06-5A58-4C28-9508-2BABD82A784B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BEA6F06-5A58-4C28-9508-2BABD82A784B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BEA6F06-5A58-4C28-9508-2BABD82A784B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BEA6F06-5A58-4C28-9508-2BABD82A784B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BEA6F06-5A58-4C28-9508-2BABD82A784B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1518C05-9443-4C6E-87BF-00D72ACECBBF}
+	EndGlobalSection
+EndGlobal
