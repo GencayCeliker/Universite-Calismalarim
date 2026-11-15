@@ -1,0 +1,7 @@
+# Gereksiz Visual Studio dosyalari
+.vs/
+bin/
+obj/
+*.user
+*.suo
+packages/
