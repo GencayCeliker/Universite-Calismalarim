@@ -27,3 +27,7 @@ Bazı alıştırmalarda iki çözüm bulunur: kendi çalışmam ve `Ders-Surumu`
 > 💡 Depoyu kısa bir klasöre klonlayın (ör. `C:\Projeler`). Web projelerinin NuGet paketleri çok uzun klasör yollarında Windows'un 260 karakter sınırına takılabilir.
 >
 > Örnek verilerdeki TC Kimlik, telefon ve e-posta bilgileri gerçek değildir.
+
+## 📄 Lisans
+
+Bu proje [MIT](LICENSE) lisansı altında sunulmuştur.
